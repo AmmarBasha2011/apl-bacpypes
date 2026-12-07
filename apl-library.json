@@ -1,0 +1,20 @@
+{
+  "name": "bacpypes",
+  "package": "bacpypes",
+  "version": "1.0.0",
+  "title": "مكتبة bacpypes — مكتبة bacpypes للغة APL للغة APL",
+  "description": "مكتبة bacpypes للغة APL. كلمات عربية للغة APL تلف حزمة bacpypes.",
+  "entry": "bacpypes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bacpypes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bacpypes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bacpypes"
+}
